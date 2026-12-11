@@ -204,6 +204,16 @@ const culture: MediaItem[] = [
     type: "vid",
     note: "The traditional dress of a Nupe girl.",
   },
+  {
+    src: Image.NupeProverbs1,
+    type: "vid",
+    note: "Nupe proverbs, recited by Kiatswa. Video: @kiatswavick on TikTok.",
+  },
+  {
+    src: Image.NupeProverbs2,
+    type: "vid",
+    note: "More Nupe proverbs, recited by Kiatswa. Video: @kiatswavick on TikTok.",
+  },
 ];
 
 const tradition: MediaItem[] = [
