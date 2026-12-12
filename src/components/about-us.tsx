@@ -3,6 +3,11 @@ import Images from "@/lib/imports";
 import { MediaExpander } from "./media-expander";
 import { Seal } from "./seal";
 import { Reveal, Section, SectionHeading } from "./section";
+import Launch01 from "../assets/launch/launch-01.jpg";
+import Launch02 from "../assets/launch/launch-02.jpg";
+import Launch03 from "../assets/launch/launch-03.jpg";
+import Launch04 from "../assets/launch/launch-04.jpg";
+import Launch08 from "../assets/launch/launch-08.jpg";
 
 const projects = [
   {
@@ -19,16 +24,14 @@ const projects = [
   },
 ];
 
-// Prints from the formal launching, restored from faded scans. File names
-// set the order (launch-01.jpg first).
-const launchPhotos = Object.entries(
-  import.meta.glob<string>("../assets/launch/*.jpg", {
-    eager: true,
-    import: "default",
-  })
-)
-  .sort(([a], [b]) => a.localeCompare(b))
-  .map(([, src]) => src);
+// Prints from the formal launching, 1983, restored from faded scans.
+const launchPhotos = [
+  { src: Launch01, caption: "The formal launching of the Landzun Development Association, 1983." },
+  { src: Launch04, caption: "Mallam Bagudu Shitima, Chairman of the occasion." },
+  { src: Launch02, caption: "The Etsu Nupe and Governor Awwal Ibrahim." },
+  { src: Launch08, caption: "The association's first President, pharmacist A. A. Adamu." },
+  { src: Launch03, caption: "The Etsu Nupe, Umaru Sanda, on the podium." },
+];
 
 const launchNote =
   "The formal launching of the Landzun Development Association and its ₦1m Bida Rehabilitation Appeal Fund, the association's first official fundraising, which went on to build the health clinic at Bangaie, Bida.";
@@ -109,15 +112,14 @@ export default function AboutUs() {
               <p className="prose-lada mt-3 max-w-2xl">
                 {launchNote} Tap a photograph to see it in full.
               </p>
-              <ul className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-4">
-                {launchPhotos.map((src, i) => (
+              <ul className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
+                {launchPhotos.map(({ src, caption }) => (
                   <li key={src}>
                     <MediaExpander
                       src={src}
                       aspect="1/1"
-                      name={`The formal launching, photograph ${i + 1} of ${launchPhotos.length}`}
+                      name={caption}
                       note={launchNote}
-                      hideCaption
                     />
                   </li>
                 ))}
