@@ -214,6 +214,11 @@ const culture: MediaItem[] = [
     type: "vid",
     note: "More Nupe proverbs, recited by Kiatswa. Video: @kiatswavick on TikTok.",
   },
+  {
+    src: Image.NupeStory,
+    type: "vid",
+    note: "A story told in the Nupe language by Kiatswa. Video: @kiatswavick on TikTok.",
+  },
 ];
 
 const tradition: MediaItem[] = [

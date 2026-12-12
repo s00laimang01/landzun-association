@@ -34,6 +34,7 @@ import NupeHistory from "../assets/nupe-history.mp4";
 import BeautifulNupeGirl from "../assets/b-nupe-girl.mp4";
 import NupeProverbs1 from "../assets/nupe-proverbs-1.mp4";
 import NupeProverbs2 from "../assets/nupe-proverbs-2.mp4";
+import NupeStory from "../assets/nupe-story.mp4";
 import SallahPrayer from "../assets/sallah-prayers.mp4";
 import SpecialReport from "../assets/special-report.mp4";
 import Clinic from "../assets/lada-clinic.jpg";
@@ -116,6 +117,7 @@ export default {
   BeautifulNupeGirl,
   NupeProverbs1,
   NupeProverbs2,
+  NupeStory,
   NupeHistory,
   SallahPrayer,
   SpecialReport,
